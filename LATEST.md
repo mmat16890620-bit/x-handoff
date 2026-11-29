@@ -1,16 +1,16 @@
 # 本日の動画（完成通知）
 
-2026-11-29
+2026-11-30
 
 状態: 完成しました。以下の2本をダウンロードしてください。
 
 ## 動画1
-題材: 柱A 新系列『1行で直った』#12 ― 重い縦動画を ffmpeg -vf scale=360:-1 の1行で解像度を半分にして軽くする（実測 22,799,799バイト → 5,296,291バイト・約77%減）
-https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-11-29/2026-11-29-reel-1-1line-scale.mp4
+題材: 柱A 新系列『1行で直った』#13 ― 左右反転した動画を ffmpeg -vf hflip の1行で元に戻す（実測 PSNR 15.98 → 38.10）
+https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-11-30/2026-11-30-reel-1-1line-flip.mp4
 
 ## 動画2
-題材: 柱A 日曜深掘り版 ― 暗くて長い素材を、公開できる1本にする全工程（切り取る→明るくする→音量を揃える・53秒）
-https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-11-29/2026-11-29-reel-2-deep-pipeline.mp4
+題材: 柱B③ 商品紹介動画サービス紹介 ― 架空美容液「AQUALIS しずく美容液」の写真1枚→Blender 3Dヒーローカット→スマホ枠着地（キーワード「商品動画」）
+https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-11-30/2026-11-30-reel-2-serum-3d.mp4
 
 カルーセル: あり（スライド6枚・同フォルダ）
 
