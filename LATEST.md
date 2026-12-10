@@ -1,16 +1,16 @@
 # 本日の動画（完成通知）
 
-日付: 2026-12-10
+日付: 2026-12-11
 
 状態: 完成しました。以下の2本をダウンロードしてください。
 
 ## 動画1（reel-1・パターン2・柱A）
-題材: 手書きメモの写真をAIに読み取らせて発注リストに清書させる
-https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-12-10/2026-12-10-reel-1-memo-order-list.mp4
+題材: アンケートの自由記述をAIに仕分けさせてみた
+https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-12-11/2026-12-11-reel-1-ai-survey-sort.mp4
 
-## 動画2（reel-2・パターン1・柱B⑤予約導線）
-題材: 予約導線つきページ紹介（予約まで迷わせない5ステップ）
-https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-12-10/2026-12-10-reel-2-reservation-intro.mp4
+## 動画2（reel-2・パターン1・柱B⑥AIチャットボット）
+題材: AIチャットボット紹介（よくある質問に自動で答える仕組み 5選）
+https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-12-11/2026-12-11-reel-2-chatbot-faq.mp4
 
 カルーセル: あり（スライド6枚・同フォルダ）
 
