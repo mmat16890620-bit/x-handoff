@@ -1,19 +1,17 @@
 # 本日の動画（完成通知）
 
-2026-12-30
+2026-12-31
 
-状態: 完成しました。以下の2本をダウンロードしてください。
+状態: 12/31分の1本目（IGリール）とカルーセルが完成しました。ラーメン「潜る」動画（夜枠分）は描画を再開し、進行中です。完成次第、このフォルダへ追加します。
 
 ## 動画1
-題材: 近くの競合10店、AIに一括で調べさせたら自店の直しどころ3つになった（柱A・パターン2・実演型）
-- IG版: https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-12-30/2026-12-30-reel-1-competitor-research.mp4
-- X版: https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-12-30/2026-12-30-reel-1-competitor-research-x.mp4
+題材: 年始のお知らせ 3媒体ぶん 1回で（GBP・Instagram・LINEの文面をAIで一括作成／クロード台本 12/31分 IG①・実演型）
+- IG版: https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-12-31/2026-12-31-claude-ig1-reel.mp4
 
-## 動画2
-題材: 年末年始の営業時間、まだ通常営業のまま？ 架空カフェの未整備5項目を直した完成形（柱B・パターン1・実演型／改善体験の実演）
-- IG版: https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-12-30/2026-12-30-reel-2-kaizen-profile-fix.mp4
-- X版: https://raw.githubusercontent.com/mmat16890620-bit/x-handoff/main/2026-12-30/2026-12-30-reel-2-kaizen-profile-fix-x.mp4
+## 動画2（夜枠・制作中）
+題材: ラーメンのスープに潜る（立体版 trace-ramen v2／クロード供給コード）
+- 状態: 2026-12-30夜のテスト描画が途中で停止していたため、2026-12-31 04:3x にテスト描画から再開済み。完成・検査後に同フォルダへ追加し、この通知を更新します。投稿は12/31夜枠、クロードQCは12/31 10時台の予定（台本側の指定どおり）。
 
-カルーセル: あり（スライド6枚・同フォルダ）
+カルーセル: あり（スライド6枚・同フォルダ。IG②「年始のお知らせ、3媒体ぶんを1回でつくる指示文」全文掲載）
 
 （このファイルは毎日、最新の完成分に更新されます）
